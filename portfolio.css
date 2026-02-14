@@ -1,0 +1,813 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', 'sans-serif';
+}
+
+body {
+    color: white;
+    background-color: black;
+}
+
+/* HEADER */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 5px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+/* LOGO */
+.logo {
+    position: relative;
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: default;
+    opacity: 0;
+    animation: slideRight 1s ease forwards;
+
+}
+
+.logo span {
+    color: red;
+}
+
+/* NAVBAR */
+.sidebar a {
+    display: inline-block;
+    font-size: 19px;
+    color: red;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: .3s;
+    border-radius: 10%;
+    opacity: 0;
+    animation: slideTop .5s ease forwards;
+    animation-delay: calc(.2s * var(--i));
+}
+
+.sidebar{
+    list-style: none;
+    display: flex;
+}
+.sidebar li{
+    margin-left: 20px;
+}
+
+
+
+.sidebar a:hover {
+    color: white;
+    box-shadow: 0 0 5px white,
+        0 0 10px white, 0 0 20px white,
+        0 0 40px white, 0 0 80px white;
+    background-color: transparent;
+    ;
+}
+
+#menu-toggle{
+    display: none;
+}
+
+.menu-icon{
+    display: none;
+}
+
+
+
+
+
+/* HOME */
+.home {
+    position: relative;
+    width: 100%;
+    justify-content: space-between;
+    height: 100vh;
+    background-color: black;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 70px 10% 0;
+}
+
+.home-content h1 {
+    font-family: "Eater", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 35px;
+    font-weight: 700;
+    opacity: 0;
+    animation: slideBottom 1s ease forwards;
+    animation-delay: .7s;
+}
+
+.home-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin: 3px 0;
+    color: red;
+    opacity: 0;
+    animation: slideRight 1s ease forwards;
+    animation-delay: 1s
+}
+
+
+.home-content h3 span {
+    color: red;
+}
+
+.home-content p {
+    font-size: 30px;
+    opacity: 0;
+    animation: slideLeft 1s ease forwards;
+    animation-delay: 1s;
+}
+
+.home-sci a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid red;
+    border-radius: 50%;
+    font-size: 20px;
+    color: red;
+    text-decoration: none;
+    transition: .5s ease;
+    opacity: 0;
+    animation: slideLeft 1s ease forwards;
+    animation-delay: calc(.2s * var(--i));
+    margin: 30px 15px 30px 0;
+
+}
+
+.home-sci a:hover {
+    background: red;
+    color: white;
+    box-shadow: 0 0 20px red;
+}
+
+.btn-box {
+    display: inline-block;
+    padding: 12px 20px;
+    background: red;
+    border-radius: 40px;
+    font-size: 16px;
+    color: white;
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .5s ease;
+    opacity: 0;
+    animation: slideTop 1s ease forwards;
+    animation-delay: 1.5s;
+}
+
+.btn-box:hover {
+    box-shadow: 0 0 5px red,
+        0 0 25px red, 0 0 50px red,
+        0 0 100px red, 0 0 200px red;
+}
+
+.home img {
+    background-color: rgb(0, 0, 0);
+    border-bottom-right-radius: 1111%;
+    border-top-left-radius: 1111%;
+    opacity: 0;
+    animation: slideLeft 1s ease forwards;
+    animation-delay: 1s;
+    box-shadow: 1px 1px 31px red;
+}
+
+/* ABOUT */
+.About {
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 5%;
+}
+
+.About img {
+    margin-top: 5%;
+    margin-left: 25%;
+    max-width: 411px;
+    height: auto;
+    width: 100%;
+    border-radius: 100%;
+    background-color: white;
+    box-shadow: 1px 1px 31px red;
+    border-color: black;
+}
+
+.about-content h2 {
+    font-size: 41px
+}
+
+.about-content h2 span {
+    color: red;
+}
+
+.about-content h4 {
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.7;
+    margin: 15px 0 30px;
+}
+
+.about-content p {
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 4rem;
+}
+
+/* MY SKILLS */
+.heading {
+    font-size: 41px;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 135px;
+}
+
+.heading span {
+    color: red;
+}
+
+
+
+#ravi {
+    display: flex;
+    background-color: black;
+    padding-top: 5%;
+    text-align: center;
+    margin: 0% 5%;
+    justify-content: center;
+    gap: 11rem;
+    font-size: 25px;
+}
+
+
+.ravishankar1 {
+    border-radius: 5%;
+    box-shadow: 1px 1px 31px red;
+    padding: 3% 2%;
+    line-height: 4rem;
+}
+
+.ravishankar1 h2 {
+    padding-bottom: 11%;
+    font-style: italic;
+}
+
+.ravishankar2 {
+    border-radius: 5%;
+    box-shadow: 1px 1px 31px red;
+    padding: 3% 6%;
+    line-height: 4rem;
+}
+
+.ravishankar2 h2 {
+    padding-bottom: 11%;
+    font-style: italic;
+}
+
+
+
+.ravishankar1 span {
+    color: red;
+}
+
+.ravishankar2 span {
+    color: red;
+}
+
+
+/* PROJECTS */
+.card-img-top {
+    width: 100%;
+    height: 51%;
+    border-top-right-radius: 5%;
+    border-top-left-radius: 5%;
+    cursor: pointer;
+}
+
+.main {
+    display: flex;
+    padding-left: 10%;
+
+}
+
+
+.cards {
+    border-radius: 5%;
+    margin-top: 111px;
+    margin-right: 9%;
+    margin-bottom: 111px;
+    box-shadow: 1px 1px 51px red;
+    transition: 2s;
+    padding-bottom: 2%;
+
+
+}
+
+
+
+.card-title {
+    font-size: 31px;
+    font-weight: 400;
+    color: red;
+    margin-left: 5px;
+}
+
+.card-text {
+    font-size: 19px;
+    margin-left: 5px;
+    margin-bottom: 21px;
+    line-height: 31px;
+
+}
+
+.lang-box {
+    border-radius: 11px;
+    box-shadow: 0px 0px 5px red;
+    font-size: 17px;
+    padding: 1px 11px 1px 11px;
+    margin-left: 5px;
+    line-height: 31px;
+}
+
+/* CONTACT */
+.contact {
+    display: flex;
+    padding: 0% 5%;
+}
+
+.contact-text {
+    padding: 11% 0%;
+    margin-right: 9%;
+
+}
+
+.contact-text h2 {
+    font-size: 41px;
+    color: red;
+}
+
+.contact-text p {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.contact-list {
+    font-size: 21px;
+    font-weight: 800;
+    list-style: none;
+}
+
+.contact-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid red;
+    border-radius: 50%;
+    font-size: 20px;
+    color: red;
+    margin-top: 11%;
+    text-decoration: none;
+    margin-left: 3%;
+}
+
+.contact-icons a:hover {
+    background: red;
+    color: white;
+    box-shadow: 0 0 20px red;
+}
+
+/* Contact form container */
+.contact-form {
+    max-width: 420px;
+    margin: 0px auto;
+    padding: 31px;
+}
+
+#contactForm ::placeholder {
+    color: red;
+}
+
+/* Form inputs & textarea */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 15px;
+    box-shadow: 1px 1px 21px red;
+    border-radius: 15px;
+    font-size: 15px;
+    outline: none;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+
+/* Textarea resize control */
+.contact-form textarea {
+    resize: none;
+}
+
+/* Send button */
+.contact-form #Send {
+    color: red;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+/* Hover & click effects */
+.contact-form #Send:hover {
+    box-shadow: 0 0 5px red,
+        0 0 10px red, 0 0 15px red,
+        0 0 20px red, 0 0 25px red;
+}
+
+
+
+
+#footer {
+    padding: 2% 0px;
+    background-color: rgb(88, 8, 8);
+    color: black;
+    text-align: center;
+    font-weight: 600;
+    font-size: 35px;
+}
+
+
+
+
+
+
+
+
+/* TABLETS */
+
+@media (max-width: 1024px) and (min-width: 768px) {
+
+    /* HEADER */
+    .header {
+        padding: 10px 4%;
+    }
+
+    .navbar a {
+        margin-left: 20px;
+        font-size: 17px;
+    }
+
+    /* HOME */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 120px 5% 0;
+        height: auto;
+    }
+
+    .home-content {
+        max-width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: 46px;
+    }
+
+    .home-content h3 {
+        font-size: 28px;
+    }
+
+    .home-content p {
+        font-size: 22px;
+    }
+
+    .home img {
+        margin-top: 40px;
+        width: 70%;
+    }
+
+    .home-sci {
+        justify-content: center;
+    }
+
+    /* ABOUT */
+    .About {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 10% 5%;
+    }
+
+    .About img {
+        margin: 0 auto 40px;
+        max-width: 300px;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+    .about-content h4 {
+        font-size: 24px;
+    }
+
+    .about-content p {
+        font-size: 18px;
+    }
+
+    /* SKILLS */
+    #ravi {
+        flex-direction: column;
+        gap: 4rem;
+        font-size: 22px;
+    }
+
+    .ravishankar1,
+    .ravishankar2 {
+        padding: 5%;
+    }
+
+    /* PROJECTS */
+    .main {
+        flex-direction: column;
+        padding-left: 0;
+        align-items: center;
+    }
+
+    .cards {
+        margin-right: 0;
+        width: 80%;
+    }
+
+    /* CONTACT */
+    .contact {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-text {
+        margin-right: 0;
+    }
+
+    .contact-icons a {
+        margin-left: 1%;
+        margin-right: 1%;
+    }
+
+    .contact-form {
+        width: 100%;
+        padding: 20px;
+    }
+
+}
+
+
+/* MOBILES */
+
+@media (max-width: 767px) {
+
+    /* HEADER */
+    .header {
+        padding: 10px 4%;
+    }
+
+    .logo {
+        font-size: 10px;
+    }
+
+    .sidebar a {
+        font-size: 10px;
+        margin-left: 1px;
+    }
+
+    /* HOME */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 5% 0;
+        height: auto;
+    }
+
+    .home-content h3 {
+        font-size: 22px;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content p {
+        font-size: 18px;
+    }
+
+    .home img {
+        width: 85%;
+        margin-top: 30px;
+        border-radius: 50%;
+    }
+
+    .home-sci {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .home-sci a {
+        margin: 10px;
+    }
+
+    .btn-box {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+
+    /* ABOUT */
+    .About {
+        grid-template-columns: 1fr;
+        padding: 15% 5%;
+        text-align: center;
+    }
+
+    .About img {
+        max-width: 250px;
+        margin: 0 auto 30px;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-content h4 {
+        font-size: 20px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+        margin-bottom: 2rem;
+    }
+
+    /* SKILLS */
+    .heading {
+        font-size: 32px;
+        padding-top: 100px;
+    }
+
+    #ravi {
+        flex-direction: column;
+        gap: 3rem;
+        font-size: 20px;
+        margin: 0 3%;
+    }
+
+    .ravishankar1,
+    .ravishankar2 {
+        padding: 6% 4%;
+        line-height: 3rem;
+    }
+
+    /* PROJECTS */
+    .main {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+    }
+
+    .cards {
+        width: 90%;
+        margin: 60px 0;
+    }
+
+    .card-title {
+        font-size: 26px;
+    }
+
+    .card-text {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    /* CONTACT */
+    .contact {
+        flex-direction: column;
+        padding: 10% 5%;
+        text-align: center;
+    }
+
+    .contact-text h2 {
+        font-size: 32px;
+    }
+
+    .contact-text p,
+    .contact-list {
+        font-size: 18px;
+    }
+
+    .contact-icons a {
+        margin: 8px;
+    }
+
+    .contact-form {
+        width: 100%;
+        padding: 20px 10px;
+    }
+
+    /* FOOTER */
+    #footer {
+        font-size: 14px;
+        padding: 4%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* KEYFRAMES */
+@keyframes slideRight {
+    0% {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes slideLeft {
+    0% {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes slideTop {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes slideBottom {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
